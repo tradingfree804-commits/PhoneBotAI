@@ -1,0 +1,10 @@
+
+containsAny(task, "whatsapp", "واٹس ایپ", "واتس اپ") -> {
+    WhatsAppController.openWhatsApp(context)
+    callback("WhatsApp کھولا جا رہا ہے۔")
+}
+
+containsAny(task, "call", "فون کرو", "کال کرو") -> {
+    PhoneController.openDialer(context)
+    callback("Dialer کھولا گیا ہے۔ نمبر چیک کرکے خود کال کریں۔")
+}
